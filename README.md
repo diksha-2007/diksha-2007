@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there 👋 I'm Diksha
 
-<!--
-**diksha-2007/diksha-2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics & Telecommunication Engineering Student
 
-Here are some ideas to get you started:
+💻 Currently learning C++ and DSA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Exploring Full Stack Web Development
+
+🤖 Interested in AI, Robotics and IoT
+
+🚀 Building projects to improve my development skills
+
+📍 Based in India
+
+## 🛠️ Tech Stack
+
+### Languages
+C++ | Python | JavaScript
+
+### Web Development
+HTML | CSS | JavaScript | React | Node.js
+
+### Tools
+Git | GitHub | VS Code | Arduino
+
+## 📊 GitHub Stats
+
+![Diksha's GitHub stats](https://github-readme-stats.vercel.app/api?username=diksha-2007&show_icons=true)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=diksha-2007)
+
+## 🌐 Connect With Me
+
+[GitHub](https://github.com/diksha-2007)
+
+[LinkedIn](YOUR_LINKEDIN_LINK)
